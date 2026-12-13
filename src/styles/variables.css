@@ -1,0 +1,77 @@
+:root {
+  /* Core Surfaces — Deep Navy & Obsidian */
+  --bg-canvas: #050611;
+  --bg-deep: #090b1a;
+  --bg-surface: rgba(14, 18, 40, 0.72);
+  --bg-surface-strong: rgba(18, 23, 52, 0.88);
+  --bg-surface-hover: rgba(24, 30, 66, 0.84);
+  --bg-input: rgba(8, 10, 26, 0.78);
+
+  /* Electric Violet & Purple Gradients */
+  --violet-300: #d8b4fe;
+  --violet-400: #c084fc;
+  --violet-500: #a855f7;
+  --violet-600: #7c3aed;
+  --indigo-500: #6366f1;
+  --indigo-600: #4f46e5;
+
+  --gradient-primary: linear-gradient(135deg, #8b5cf6 0%, #6366f1 52%, #a855f7 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #9d6eff 0%, #7477ff 52%, #b96cff 100%);
+  --gradient-text: linear-gradient(120deg, #ffffff 10%, #e9d5ff 55%, #a78bfa 100%);
+  --gradient-border: linear-gradient(135deg, rgba(168, 85, 247, 0.45), rgba(99, 102, 241, 0.16), rgba(192, 132, 252, 0.35));
+
+  /* Semantic Status Colors */
+  --emerald-400: #34d399;
+  --emerald-500: #10b981;
+  --emerald-bg: rgba(16, 185, 129, 0.12);
+  --emerald-border: rgba(52, 211, 153, 0.28);
+
+  --amber-400: #fbbf24;
+  --amber-500: #f59e0b;
+  --amber-bg: rgba(245, 158, 11, 0.12);
+  --amber-border: rgba(251, 191, 36, 0.3);
+
+  --rose-400: #fb7185;
+  --rose-500: #f43f5e;
+  --rose-bg: rgba(244, 63, 94, 0.12);
+  --rose-border: rgba(251, 113, 133, 0.3);
+
+  /* Text Hierarchy */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #8b95b5;
+  --text-subtle: #647094;
+
+  /* Borders & Glassmorphism */
+  --border-glass: rgba(167, 139, 250, 0.16);
+  --border-glass-hover: rgba(192, 132, 252, 0.38);
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --glass-blur: blur(18px);
+  --shadow-card: 0 18px 50px rgba(2, 4, 16, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  --shadow-glow: 0 10px 35px rgba(124, 58, 237, 0.35);
+  --shadow-glow-lg: 0 18px 50px rgba(124, 58, 237, 0.45);
+
+  /* Radii & Spacing */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+  --radius-pill: 9999px;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout */
+  --max-width: 1220px;
+  --nav-height: 76px;
+  --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Arabic RTL Typography */
+[dir='rtl'] {
+  --font-display: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Cairo', system-ui, -apple-system, sans-serif;
+}
